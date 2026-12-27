@@ -1,0 +1,42 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24402741",
+  "base_archive_sha256": "0c76f0823848174c1068dc10856f65042f8a2e691f7b92ce2faaf48ae3600185",
+  "concept_doi": "10.5281/zenodo.24402652",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted, non-blind AI comparison of the listed glyphs with the same witness. No human or expert verification.",
+  "position_convention": "Unicode codepoints in the complete marked JSON unit, including punctuation. Zero-based, end excluded. Boxes are approximate [left, top, right, bottom] on the cited image at its recorded size.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 9,
+      "unit": "f09-l-c07",
+      "start": 6,
+      "end": 7,
+      "before": "飮",
+      "after": "飲",
+      "decision": "採用",
+      "reason": "「少衰」下字的左旁上作人形，框下豎筆向左下伸出再上挑，右側另有斜點。與下字「食」的起筆相近，照左旁筆形錄「飲」。",
+      "source_image_sha256": "963b7cbee91eac4d188188747692d672685d1b5cae239b78aaa171821cb9892b",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00001002%2FRB00001002_00009_0.ptif/full/2000,/0/default.jpg",
+      "image_size": [
+        2000,
+        1335
+      ],
+      "bbox_xyxy": [
+        456,
+        530,
+        530,
+        631
+      ],
+      "bbox_scope": "approximate glyph vicinity",
+      "column_bbox_xyxy": [
+        462,
+        286,
+        523,
+        1064
+      ]
+    }
+  ]
+}
